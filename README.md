@@ -1,6 +1,25 @@
-# WorldBanks-Developed-Country-Thresholds
+<p align="center">
+  <img src="assets/banner.svg" alt="World Bank's Developed Country Thresholds Banner" width="100%" />
+</p>
 
-### Projected World Bank Income Thresholds (2026–2047)
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/World%20Bank-Income%20Thresholds-0071BC?style=flat-square" alt="World Bank Income Thresholds"/>
+  <img src="https://img.shields.io/badge/Horizon-2026%E2%80%932047-10B981?style=flat-square" alt="2026-2047"/>
+  <img src="https://img.shields.io/badge/Inflation%20Scenarios-2.0%25%20%7C%202.5%25%20%7C%203.0%25-F59E0B?style=flat-square" alt="Inflation Scenarios"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌍 World Bank's Developed Country Thresholds (2026–2047)
+
+📊 **Projected World Bank GNI per capita income thresholds** for **Upper-Middle-Income** and **High-Income (Developed Country)** classifications from **2026 to 2047**, modeled across **2.0%**, **2.5%**, and **3.0%** annual inflation scenarios.
+
+## 📌 Overview
+
+The World Bank updates its country income classifications annually based on **Gross National Income (GNI) per capita** (Atlas method, in current USD), adjusting the thresholds for inflation using the **SDR (Special Drawing Rights) deflator**. This repository provides a long-term reference table projecting how the **Upper-Middle-Income** and **High-Income** thresholds evolve over a 22-year horizon (2026–2047) under three standard inflation assumptions.
+
+## 📈 Projected World Bank Income Thresholds (2026–2047)
 
 | Year | 2.0% Inflation: Upper-Middle | 2.0% Inflation: High-Income | 2.5% Inflation: Upper-Middle | 2.5% Inflation: High-Income | 3.0% Inflation: Upper-Middle | 3.0% Inflation: High-Income |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -27,3 +46,21 @@
 | **2046** | $6,889 | $21,360 | $7,597 | $23,555 | $8,373 | $25,963 |
 | **2047** | **$7,027** | **$21,788** | **$7,787** | **$24,144** | **$8,624** | **$26,742** |
 
+## 🔍 Key Takeaways
+
+- **2026 Baseline:** Upper-Middle-Income starts at **$4,636** and High-Income starts at **$14,375**.
+- **2047 High-Income Target:** Reaching developed-country (high-income) status by 2047 requires **$21,788** (at 2.0% inflation), **$24,144** (at 2.5% inflation), or **$26,742** (at 3.0% inflation).
+- **Use Cases:** Useful for macroeconomic forecasting, development economics research, policy planning, and long-term GDP/GNI per capita benchmarking.
+
+## 📈 Star History
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/WorldBanks-Developed-Country-Thresholds&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/WorldBanks-Developed-Country-Thresholds&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for visiting and using this repository! 🙏
+
+If you found this data helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own analysis
+- 📢 **Sharing** it with fellow researchers and economics enthusiasts
+- ☕ **Buying me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
